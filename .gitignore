@@ -1,0 +1,29 @@
+# Ambiente Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Variáveis de ambiente
+.env
+.env.local
+
+# Arquivos de áudio/vídeo (podem ser grandes e são dados de teste)
+*.mp3
+*.mp4
+*.wav
+*.ogg
+temp_audio.*
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
